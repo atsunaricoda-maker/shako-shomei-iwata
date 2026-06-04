@@ -5,6 +5,9 @@
 
 `index.html` の1ファイルだけで動きます。インストール不要・オフライン動作・**個人情報は端末内のみで処理**（外部送信なし）。
 
+> 🌐 **公開URL（スマホで開く）: https://atsunaricoda-maker.github.io/shako-shomei-iwata/**
+> このURLをスマホのブラウザで開き、「ホーム画面に追加」でアプリになります（PWA）。
+
 ---
 
 ## 特長
